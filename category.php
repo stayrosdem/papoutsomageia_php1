@@ -138,8 +138,8 @@ $current = $categories[$type];
             background:
                 linear-gradient(
                     135deg,
-                    rgba(20, 28, 40, .97),
-                    rgba(65, 30, 85, .97)
+                    rgba(193, 122, 222, 0.97),
+                    rgba(254, 254, 254, 0.97)
                 );
 
             animation:
@@ -264,21 +264,17 @@ $current = $categories[$type];
 
 
         .category-option img {
-
-            position: absolute;
-
-            inset: 0;
-
-            width: 100%;
-
-            height: 100%;
-
-            object-fit: cover;
-
-            transition:
-                transform .45s ease;
-
-        }
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center ;
+    transition: transform .45s ease;
+}
+.category-option img[src*="wallet"] {
+    object-position: center 15%;
+}
 
 
         .category-option::after {
@@ -482,7 +478,7 @@ $current = $categories[$type];
                     80px 18px 30px;
 
             }
-
+            
 
             .category-menu-logo {
 

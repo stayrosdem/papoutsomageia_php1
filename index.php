@@ -545,10 +545,6 @@ $products = $pdo->query(
         </div>
 
 
-        <p>
-            Τα προϊόντα διαχειρίζονται από το admin panel.
-        </p>
-
     </div>
 
 
